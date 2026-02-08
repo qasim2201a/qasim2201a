@@ -5,7 +5,7 @@
 </p>
 
 <p style="background-color: orange;">
-Hi! I’m <strong>Qasim Shah</strong><br>
+Hi! I’m <strong> Syed Qasim</strong><br>
 I’m a passionate <em>Full-Stack Web Developer</em> and <em>Software Engineer</em><br>
 I love building 
 </p>
