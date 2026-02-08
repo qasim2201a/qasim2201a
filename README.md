@@ -35,13 +35,9 @@ I love building
   <img src="https://img.shields.io/badge/Github%20-stats-brightgreen?style=for-the-badge&logo=github" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Iamdeveloper1&show_icons=true&theme=dark" />
-</p>
+![Stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Iamdeveloper1)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Iamdeveloper1&layout=compact" />
-</p>
+![Langs](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Iamdeveloper1&layout=compact)
 
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Iamdeveloper1&theme=dark)
